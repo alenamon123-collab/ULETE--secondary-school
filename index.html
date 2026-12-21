@@ -1,0 +1,1024 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#102b46">
+<title>ULETE Secondary School</title>
+
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+
+<style>
+:root {
+    --navy:#102b46;
+    --gold:#d5a74d;
+    --light:#f5f7fa;
+}
+
+* {
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html {
+    scroll-behavior:smooth;
+    scroll-padding-top:85px;
+}
+
+body {
+    font-family:'DM Sans',sans-serif;
+    color:#263747;
+    line-height:1.7;
+}
+
+.container {
+    width:min(1140px,90%);
+    margin:auto;
+}
+
+.section-padding {
+    padding:85px 0;
+}
+
+h2 {
+    font-family:'Playfair Display',serif;
+    font-size:36px;
+    color:var(--navy);
+    margin:12px 0 18px;
+}
+
+p {color:#718091;}
+
+.section-label {
+    color:var(--gold);
+    font-size:12px;
+    font-weight:800;
+    letter-spacing:2px;
+}
+
+/* HEADER */
+
+.header {
+    background:white;
+    position:sticky;
+    top:0;
+    z-index:1000;
+    box-shadow:0 2px 15px #00000010;
+}
+
+.navbar {
+    min-height:80px;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+}
+
+.logo {
+    display:flex;
+    align-items:center;
+    gap:10px;
+    text-decoration:none;
+    color:var(--navy);
+}
+
+.logo-icon {
+    width:46px;
+    height:46px;
+    display:grid;
+    place-items:center;
+    background:var(--navy);
+    color:var(--gold);
+    font-size:27px;
+    font-weight:bold;
+    border-radius:7px;
+}
+
+.logo-text strong {
+    display:block;
+    font-size:20px;
+    letter-spacing:2px;
+}
+
+.logo-text span {
+    font-size:9px;
+    font-weight:800;
+    letter-spacing:1px;
+}
+
+.menu-toggle {
+    background:none;
+    border:none;
+    color:var(--navy);
+    font-size:29px;
+    cursor:pointer;
+}
+
+.nav-links {
+    display:none;
+    position:absolute;
+    top:80px;
+    right:0;
+    width:280px;
+    max-width:100%;
+    background:white;
+    list-style:none;
+    padding:15px 25px;
+    box-shadow:0 10px 20px #00000015;
+}
+
+.nav-links.active {
+    display:block;
+}
+
+.nav-links li {
+    padding:12px 0;
+    border-bottom:1px solid #edf0f3;
+}
+
+.nav-links a {
+    text-decoration:none;
+    color:#34485a;
+    font-size:14px;
+    font-weight:700;
+}
+
+.nav-login {
+    width:100%;
+    padding:12px;
+    background:var(--navy);
+    color:white;
+    border:none;
+    border-radius:5px;
+    font-weight:800;
+    cursor:pointer;
+}
+
+/* HERO */
+
+.hero {
+    min-height:580px;
+    position:relative;
+    display:flex;
+    align-items:center;
+    color:white;
+    background:url("alarms/IMG_59ea768f-b7dd-47b1-962e-094b08fba0e0.webp") center/cover no-repeat;
+}
+
+.hero-overlay {
+    position:absolute;
+    inset:0;
+    background:linear-gradient(90deg,rgba(8,28,47,.95),rgba(8,28,47,.65),rgba(8,28,47,.2));
+}
+
+.hero-content {
+    position:relative;
+    z-index:2;
+    padding-top:60px;
+    padding-bottom:90px;
+}
+
+.hero-label {
+    color:var(--gold);
+    font-size:12px;
+    letter-spacing:2px;
+    font-weight:800;
+}
+
+.hero h1 {
+    font-family:'Playfair Display',serif;
+    font-size:clamp(38px,5.5vw,65px);
+    max-width:750px;
+    line-height:1.15;
+    margin-top:20px;
+}
+
+.hero h1 span {color:var(--gold);}
+
+.hero-content p {
+    max-width:560px;
+    margin:22px 0 30px;
+    color:#e4e9ef;
+}
+
+.btn {
+    display:inline-block;
+    padding:14px 25px;
+    border-radius:4px;
+    text-decoration:none;
+    font-size:13px;
+    font-weight:800;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.btn-gold {
+    background:var(--gold);
+    color:var(--navy);
+    border:1px solid var(--gold);
+}
+
+.hero-bottom {
+    position:absolute;
+    bottom:0;
+    width:100%;
+    padding:15px;
+    text-align:center;
+    background:#081c2fcc;
+    color:var(--gold);
+    font-size:11px;
+    font-weight:800;
+    letter-spacing:2px;
+}
+
+/* ABOUT */
+
+.about-school {background:var(--light);}
+
+.section-heading {
+    max-width:700px;
+    text-align:center;
+    margin:0 auto 40px;
+}
+
+.section-heading p {margin-top:10px;}
+
+.about-description {
+    max-width:850px;
+    margin:0 auto 40px;
+    text-align:center;
+}
+
+.about-description h3 {
+    color:var(--navy);
+    font-size:23px;
+    margin-bottom:12px;
+}
+
+.about-gallery {
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:20px;
+}
+
+.about-gallery img {
+    width:100%;
+    height:240px;
+    object-fit:cover;
+    border-radius:8px;
+    transition:.3s;
+}
+
+.about-gallery img:hover {
+    transform:translateY(-5px);
+}
+
+/* ACADEMICS */
+
+.academic-grid {
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:22px;
+}
+
+.academic-card {
+    padding:30px 22px;
+    border:1px solid #e7ebef;
+    border-radius:8px;
+    transition:.3s;
+}
+
+.academic-card:hover {
+    transform:translateY(-6px);
+    border-color:var(--gold);
+}
+
+.academic-icon {
+    width:55px;
+    height:55px;
+    display:grid;
+    place-items:center;
+    background:#f1f4f7;
+    border-radius:50%;
+    font-size:25px;
+    margin-bottom:18px;
+}
+
+.academic-card h3 {
+    color:var(--navy);
+    margin-bottom:10px;
+}
+
+.academic-card p {font-size:14px;}
+
+/* PORTALS */
+
+.portals {background:var(--light);}
+
+.portal-grid {
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:22px;
+}
+
+.portal-card {
+    padding:30px 22px;
+    background:white;
+    border:1px solid #e7ebef;
+    border-radius:8px;
+    text-align:center;
+    transition:.3s;
+}
+
+.portal-card:hover {
+    transform:translateY(-7px);
+    border-color:var(--gold);
+}
+
+.portal-icon {
+    width:65px;
+    height:65px;
+    display:grid;
+    place-items:center;
+    background:#f1f4f7;
+    border-radius:50%;
+    font-size:28px;
+    margin:0 auto 18px;
+}
+
+.portal-card h3 {
+    color:var(--navy);
+    margin-bottom:10px;
+}
+
+.portal-card p {font-size:13px;}
+
+/* NEWS */
+
+.news-grid {
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:22px;
+}
+
+.news-card {
+    padding:30px;
+    background:var(--light);
+    border-left:4px solid var(--gold);
+    border-radius:5px;
+}
+
+.news-card span {
+    color:var(--gold);
+    font-size:11px;
+    font-weight:800;
+}
+
+.news-card h3 {
+    color:var(--navy);
+    margin:12px 0;
+}
+
+/* CONTACT */
+
+.contact {
+    background:var(--navy);
+    color:white;
+}
+
+.contact-content {
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    gap:30px;
+}
+
+.contact h2 {
+    color:white;
+    max-width:600px;
+}
+
+.contact p {
+    color:#c4d0dc;
+    max-width:600px;
+}
+
+/* FOOTER */
+
+.footer {
+    background:#091e32;
+    padding:25px 15px;
+    text-align:center;
+}
+
+.copyright {
+    color:#aab9c8;
+    font-size:12px;
+}
+
+/* MODALS */
+
+.modal {
+    position:fixed;
+    inset:0;
+    z-index:2000;
+    background:#051220dc;
+    display:none;
+    align-items:center;
+    justify-content:center;
+    padding:20px;
+    overflow-y:auto;
+}
+
+.modal.active {display:flex;}
+
+body.modal-open {overflow:hidden;}
+
+.login-box {
+    position:relative;
+    background:white;
+    width:100%;
+    max-width:430px;
+    padding:35px;
+    border-radius:10px;
+    text-align:center;
+    margin:auto;
+}
+
+.close-modal {
+    position:absolute;
+    top:10px;
+    right:15px;
+    background:none;
+    border:none;
+    font-size:28px;
+    cursor:pointer;
+}
+
+.login-logo {
+    width:55px;
+    height:55px;
+    display:grid;
+    place-items:center;
+    background:var(--navy);
+    color:var(--gold);
+    border-radius:8px;
+    font-size:30px;
+    margin:0 auto 15px;
+}
+
+.login-box h2 {font-size:29px;}
+
+.login-box > p {
+    font-size:13px;
+    margin-bottom:20px;
+}
+
+.login-box form {text-align:left;}
+
+.login-box label {
+    display:block;
+    font-size:13px;
+    font-weight:700;
+    margin:13px 0 6px;
+}
+
+.login-box input,
+.login-box select {
+    width:100%;
+    padding:13px;
+    border:1px solid #dce2e8;
+    border-radius:5px;
+    outline:none;
+    font-family:inherit;
+    font-size:14px;
+    background:white;
+}
+
+.login-box input:focus,
+.login-box select:focus {
+    border-color:var(--gold);
+}
+
+.login-submit {
+    width:100%;
+    padding:14px;
+    margin-top:22px;
+    background:var(--navy);
+    color:white;
+    border:none;
+    border-radius:5px;
+    font-weight:800;
+    cursor:pointer;
+}
+
+.register-link {
+    margin-top:20px;
+    font-size:13px;
+    color:#718091;
+}
+
+.register-link button,
+.back-login {
+    background:none;
+    border:none;
+    color:#b38635;
+    font-weight:800;
+    cursor:pointer;
+    font-family:inherit;
+}
+
+.back-login {
+    display:block;
+    margin:20px auto 0;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:900px) {
+    .about-gallery {
+        grid-template-columns:repeat(2,1fr);
+    }
+
+    .academic-grid,
+    .portal-grid {
+        grid-template-columns:repeat(2,1fr);
+    }
+}
+
+@media(max-width:600px) {
+    .container {width:92%;}
+
+    .section-padding {padding:65px 0;}
+
+    h2 {font-size:29px;}
+
+    .hero {min-height:550px;}
+
+    .hero h1 {font-size:39px;}
+
+    .hero-content p {font-size:14px;}
+
+    .about-gallery {
+        grid-template-columns:repeat(2,1fr);
+        gap:12px;
+    }
+
+    .about-gallery img {height:160px;}
+
+    .academic-grid,
+    .portal-grid,
+    .news-grid {
+        grid-template-columns:1fr;
+    }
+
+    .contact-content {
+        flex-direction:column;
+        align-items:flex-start;
+    }
+
+    .login-box {padding:28px 20px;}
+}
+
+@media(max-width:360px) {
+    .hero h1 {font-size:33px;}
+
+    .about-gallery {grid-template-columns:1fr;}
+
+    .about-gallery img {height:220px;}
+}
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+
+<header class="header">
+<nav class="navbar container">
+
+<a href="#home" class="logo">
+    <div class="logo-icon">U</div>
+    <div class="logo-text">
+        <strong>ULETE</strong>
+        <span>SECONDARY SCHOOL</span>
+    </div>
+</a>
+
+<button class="menu-toggle" id="menuToggle"
+aria-label="Open menu" aria-expanded="false">☰</button>
+
+<ul class="nav-links" id="navLinks">
+    <li><a href="#home">Home</a></li>
+    <li><a href="#about">About Us</a></li>
+    <li><a href="#academics">Academics</a></li>
+    <li><a href="#portals">Portals</a></li>
+    <li><a href="#news">News & Events</a></li>
+    <li><a href="#contact">Contact</a></li>
+    <li>
+        <button class="nav-login" onclick="openLogin()">
+            Login to School System
+        </button>
+    </li>
+</ul>
+
+</nav>
+</header>
+
+<!-- HERO -->
+
+<section class="hero" id="home">
+<div class="hero-overlay"></div>
+
+<div class="container hero-content">
+    <span class="hero-label">WELCOME TO ULETE SECONDARY SCHOOL</span>
+
+    <h1>
+        Building Bright Minds,
+        <span>Shaping Better Futures.</span>
+    </h1>
+
+    <p>
+        Empowering students with knowledge, discipline,
+        creativity and the skills needed to succeed in life.
+    </p>
+
+    <a href="#about" class="btn btn-gold">
+        Discover Our School
+    </a>
+</div>
+
+<div class="hero-bottom">
+    EDUCATION • DISCIPLINE • EXCELLENCE
+</div>
+</section>
+
+<!-- ABOUT -->
+
+<section class="about-school section-padding" id="about">
+<div class="container">
+
+<div class="section-heading">
+    <span class="section-label">GET TO KNOW US</span>
+    <h2>About ULETE Secondary School</h2>
+    <p>
+        Discover our school, our environment and
+        the community behind our commitment to education.
+    </p>
+</div>
+
+<div class="about-description">
+    <h3>Our School</h3>
+    <p>
+        ULETE Secondary School is dedicated to providing
+        quality education, promoting discipline and
+        developing students academically and socially.
+        We believe that education plays an important role
+        in building a better future.
+    </p>
+</div>
+
+<div class="about-gallery">
+    <img src="alarms/IMG_14ed118a-22e7-4cd6-bede-8d90c055b78c.webp" alt="School image 1">
+    <img src="alarms/IMG_2c107dae-434a-4abf-b3c9-b60bb9260dd1.webp" alt="School image 2">
+    <img src="alarms/IMG_495f3574-2c42-46d0-af1f-c870f824237e.webp" alt="School image 3">
+    <img src="alarms/IMG_abc13769-ba4a-473c-bd24-4cdcc38a3c54.webp" alt="School image 4">
+    <img src="alarms/IMG_b8e0bd65-c6c3-4656-8ad5-2287db5d9340.webp" alt="School image 5">
+    <img src="alarms/IMG_ce478459-73c7-4dce-b543-207d211bbc64.webp" alt="School image 6">
+</div>
+
+</div>
+</section>
+
+<!-- ACADEMICS -->
+
+<section class="section-padding" id="academics">
+<div class="container">
+
+<div class="section-heading">
+    <span class="section-label">LEARNING & DEVELOPMENT</span>
+    <h2>Academic Excellence</h2>
+    <p>Creating opportunities for students to learn and develop.</p>
+</div>
+
+<div class="academic-grid">
+
+<div class="academic-card">
+    <div class="academic-icon">📚</div>
+    <h3>Quality Education</h3>
+    <p>Supporting effective teaching and learning for academic development.</p>
+</div>
+
+<div class="academic-card">
+    <div class="academic-icon">🎯</div>
+    <h3>Student Development</h3>
+    <p>Encouraging creativity, responsibility and personal growth.</p>
+</div>
+
+<div class="academic-card">
+    <div class="academic-icon">🏆</div>
+    <h3>Academic Excellence</h3>
+    <p>Promoting commitment, hard work and achievement.</p>
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- PORTALS: NO LOGIN BUTTONS -->
+
+<section class="portals section-padding" id="portals">
+<div class="container">
+
+<div class="section-heading">
+    <span class="section-label">DIGITAL SCHOOL SYSTEM</span>
+    <h2>School Portals</h2>
+    <p>Our digital system serves the entire school community.</p>
+</div>
+
+<div class="portal-grid">
+
+<div class="portal-card">
+    <div class="portal-icon">🎓</div>
+    <h3>Student</h3>
+    <p>Access academic information and student services.</p>
+</div>
+
+<div class="portal-card">
+    <div class="portal-icon">👨‍👩‍👧</div>
+    <h3>Parent</h3>
+    <p>Stay informed about your child's school progress.</p>
+</div>
+
+<div class="portal-card">
+    <div class="portal-icon">👨‍🏫</div>
+    <h3>Teacher</h3>
+    <p>Access teaching and academic management tools.</p>
+</div>
+
+<div class="portal-card">
+    <div class="portal-icon">🏫</div>
+    <h3>Headmaster</h3>
+    <p>Manage school activities and monitor performance.</p>
+</div>
+
+<div class="portal-card">
+    <div class="portal-icon">⚙️</div>
+    <h3>Admin</h3>
+    <p>Manage system users and school records.</p>
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- NEWS -->
+
+<section class="section-padding" id="news">
+<div class="container">
+
+<div class="section-heading">
+    <span class="section-label">STAY CONNECTED</span>
+    <h2>News & Events</h2>
+    <p>Stay informed about school announcements and important events.</p>
+</div>
+
+<div class="news-grid">
+    <div class="news-card">
+        <span>SCHOOL ANNOUNCEMENTS</span>
+        <h3>Latest Announcements</h3>
+        <p>Important school announcements and information will be published here.</p>
+    </div>
+
+    <div class="news-card">
+        <span>SCHOOL EVENTS</span>
+        <h3>Upcoming Events</h3>
+        <p>School activities, academic events and important dates will be displayed here.</p>
+    </div>
+</div>
+
+</div>
+</section>
+
+<!-- CONTACT -->
+
+<section class="contact section-padding" id="contact">
+<div class="container contact-content">
+
+<div>
+    <span class="section-label">GET IN TOUCH</span>
+    <h2>Connect With ULETE Secondary School</h2>
+    <p>For admissions, enquiries and other school information, contact the school administration.</p>
+</div>
+
+<a href="mailto:" class="btn btn-gold">Contact School →</a>
+
+</div>
+</section>
+
+<!-- FOOTER -->
+
+<footer class="footer">
+<div class="copyright">
+© <span id="year"></span> ULETE Secondary School. All Rights Reserved.
+</div>
+</footer>
+
+<!-- LOGIN MODAL -->
+
+<div class="modal" id="loginModal">
+<div class="login-box">
+
+<button class="close-modal" onclick="closeModals()">×</button>
+
+<div class="login-logo">U</div>
+<span class="section-label">ULETE DIGITAL SYSTEM</span>
+<h2>Welcome Back</h2>
+<p>Login to your school account.</p>
+
+<form id="loginForm">
+
+<label for="role">Account Type</label>
+<select id="role" required>
+    <option value="">Select your role</option>
+    <option>Student</option>
+    <option>Parent</option>
+    <option>Teacher</option>
+    <option>Headmaster</option>
+    <option>Admin</option>
+</select>
+
+<label for="username">Username / ID</label>
+<input type="text" id="username" placeholder="Enter your username or ID" required>
+
+<label for="password">Password</label>
+<input type="password" id="password" placeholder="Enter your password" required>
+
+<button type="submit" class="login-submit">Login to Dashboard →</button>
+
+</form>
+
+<div class="register-link">
+    Don't have an account?
+    <button onclick="openRegister()">Register here</button>
+</div>
+
+</div>
+</div>
+
+<!-- REGISTER MODAL -->
+
+<div class="modal" id="registerModal">
+<div class="login-box">
+
+<button class="close-modal" onclick="closeModals()">×</button>
+
+<div class="login-logo">U</div>
+<span class="section-label">ULETE DIGITAL SYSTEM</span>
+<h2>Create Account</h2>
+<p>Register for a school account.</p>
+
+<form id="registerForm">
+
+<label for="regName">Full Name</label>
+<input type="text" id="regName" placeholder="Enter your full name" required>
+
+<label for="regRole">Account Type</label>
+<select id="regRole" required>
+    <option value="">Select account type</option>
+    <option>Student</option>
+    <option>Parent</option>
+    <option>Teacher</option>
+    <option>Headmaster</option>
+    <option>Admin</option>
+</select>
+
+<label for="regID">School ID / Registration Number</label>
+<input type="text" id="regID" placeholder="Enter your school ID" required>
+
+<label for="regEmail">Email Address</label>
+<input type="email" id="regEmail" placeholder="Enter your email address" required>
+
+<label for="regPassword">Create Password</label>
+<input type="password" id="regPassword" placeholder="Create a password" minlength="6" required>
+
+<label for="regConfirm">Confirm Password</label>
+<input type="password" id="regConfirm" placeholder="Confirm your password" minlength="6" required>
+
+<button type="submit" class="login-submit">Create Account →</button>
+
+</form>
+
+<button class="back-login" onclick="backToLogin()">
+← Already have an account? Login
+</button>
+
+</div>
+</div>
+
+<!-- JAVASCRIPT -->
+
+<script>
+
+// MENU
+
+const menuToggle = document.getElementById("menuToggle");
+const navLinks = document.getElementById("navLinks");
+
+menuToggle.addEventListener("click", function() {
+    navLinks.classList.toggle("active");
+
+    const open = navLinks.classList.contains("active");
+
+    menuToggle.textContent = open ? "✕" : "☰";
+    menuToggle.setAttribute("aria-expanded",open);
+});
+
+// CLOSE MENU AFTER NAVIGATION
+
+document.querySelectorAll(".nav-links a").forEach(link => {
+    link.addEventListener("click",function() {
+        navLinks.classList.remove("active");
+        menuToggle.textContent = "☰";
+        menuToggle.setAttribute("aria-expanded","false");
+    });
+});
+
+// MODALS
+
+const loginModal = document.getElementById("loginModal");
+const registerModal = document.getElementById("registerModal");
+
+function openLogin() {
+    closeModals();
+    loginModal.classList.add("active");
+    document.body.classList.add("modal-open");
+
+    navLinks.classList.remove("active");
+    menuToggle.textContent = "☰";
+}
+
+function openRegister() {
+    loginModal.classList.remove("active");
+    registerModal.classList.add("active");
+    document.body.classList.add("modal-open");
+}
+
+function backToLogin() {
+    registerModal.classList.remove("active");
+    loginModal.classList.add("active");
+}
+
+function closeModals() {
+    loginModal.classList.remove("active");
+    registerModal.classList.remove("active");
+    document.body.classList.remove("modal-open");
+}
+
+// CLICK OUTSIDE MODAL
+
+document.querySelectorAll(".modal").forEach(modal => {
+    modal.addEventListener("click",function(event) {
+        if(event.target === modal) closeModals();
+    });
+});
+
+// ESCAPE KEY
+
+document.addEventListener("keydown",function(event) {
+    if(event.key === "Escape") closeModals();
+});
+
+// DEMO LOGIN
+
+document.getElementById("loginForm").addEventListener("submit",function(event) {
+    event.preventDefault();
+
+    alert("Login interface is ready! Authentication will be connected to the school database.");
+});
+
+// DEMO REGISTRATION
+
+document.getElementById("registerForm").addEventListener("submit",function(event) {
+    event.preventDefault();
+
+    const password = document.getElementById("regPassword").value;
+    const confirm = document.getElementById("regConfirm").value;
+
+    if(password !== confirm) {
+        alert("Passwords do not match. Please try again.");
+        return;
+    }
+
+    alert("Registration form completed! School administration approval will be required.");
+});
+
+// YEAR
+
+document.getElementById("year").textContent = new Date().getFullYear();
+
+</script>
+
+</body>
+</html>
